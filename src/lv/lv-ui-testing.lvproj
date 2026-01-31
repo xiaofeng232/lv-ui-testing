@@ -1,5 +1,5 @@
 ﻿<?xml version='1.0' encoding='UTF-8'?>
-<Project Type="Project" LVVersion="20008000">
+<Project Type="Project" LVVersion="19008000">
 	<Item Name="My Computer" Type="My Computer">
 		<Property Name="server.app.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="server.control.propertiesEnabled" Type="Bool">true</Property>
@@ -10,63 +10,43 @@
 		<Property Name="server.vi.callsEnabled" Type="Bool">true</Property>
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
-		<Item Name="Example" Type="Folder">
-			<Item Name="example 3" Type="Folder">
-				<Item Name="example 3 - subpanel.vi" Type="VI" URL="../examples/example 3 - subpanel.vi"/>
-				<Item Name="example 3 - subpanel1.vi" Type="VI" URL="../examples/example 3 - subpanel1.vi"/>
-				<Item Name="example 3 - subpanel2.vi" Type="VI" URL="../examples/example 3 - subpanel2.vi"/>
-			</Item>
-			<Item Name="example 4b" Type="Folder">
-				<Item Name="example 4b - child.vi" Type="VI" URL="../examples/example 4b - child.vi"/>
-				<Item Name="example 4b - grand child.vi" Type="VI" URL="../examples/example 4b - grand child.vi"/>
-				<Item Name="example 4b - string.vi" Type="VI" URL="../examples/example 4b - string.vi"/>
-			</Item>
-			<Item Name="example 5" Type="Folder">
-				<Item Name="example 5 - child.vi" Type="VI" URL="../examples/example 5 - child.vi"/>
-				<Item Name="example 5 - grand child.vi" Type="VI" URL="../examples/example 5 - grand child.vi"/>
-				<Item Name="example 5 - parent.vi" Type="VI" URL="../examples/example 5 - parent.vi"/>
-			</Item>
-			<Item Name="example 6" Type="Folder">
-				<Item Name="example 6 - child.vi" Type="VI" URL="../examples/example 6 - child.vi"/>
-				<Item Name="example 6 - grand child.vi" Type="VI" URL="../examples/example 6 - grand child.vi"/>
-				<Item Name="example 6 - visibility.vi" Type="VI" URL="../examples/example 6 - visibility.vi"/>
-			</Item>
-			<Item Name="example 7" Type="Folder">
-				<Item Name="example 7 - child.vi" Type="VI" URL="../examples/example 7 - child.vi"/>
-				<Item Name="example 7 - cluster.vi" Type="VI" URL="../examples/example 7 - cluster.vi"/>
-				<Item Name="example 7 - grand child.vi" Type="VI" URL="../examples/example 7 - grand child.vi"/>
-			</Item>
-			<Item Name="example 8" Type="Folder">
-				<Item Name="example 8 - child.vi" Type="VI" URL="../examples/example 8 - child.vi"/>
-				<Item Name="example 8 - grand child.vi" Type="VI" URL="../examples/example 8 - grand child.vi"/>
-				<Item Name="example 8 - mouse click.vi" Type="VI" URL="../examples/example 8 - mouse click.vi"/>
-			</Item>
-			<Item Name="example 9" Type="Folder">
-				<Item Name="example 9 - bool.vi" Type="VI" URL="../examples/example 9 - bool.vi"/>
-				<Item Name="example 9 - child.vi" Type="VI" URL="../examples/example 9 - child.vi"/>
-				<Item Name="example 9 - grand child.vi" Type="VI" URL="../examples/example 9 - grand child.vi"/>
-			</Item>
-			<Item Name="example 14" Type="Folder">
-				<Item Name="example 14 - sp.vi" Type="VI" URL="../examples/example 14 - sp.vi"/>
-				<Item Name="example 14 - splitters.vi" Type="VI" URL="../examples/example 14 - splitters.vi"/>
-				<Item Name="example 14 - ssp.vi" Type="VI" URL="../examples/example 14 - ssp.vi"/>
-				<Item Name="example 14 - sub ssp.vi" Type="VI" URL="../examples/example 14 - sub ssp.vi"/>
-				<Item Name="example 14 - sub.vi" Type="VI" URL="../examples/example 14 - sub.vi"/>
-			</Item>
-			<Item Name="exemple 13" Type="Folder">
-				<Item Name="example 13 - child.vi" Type="VI" URL="../examples/example 13 - child.vi"/>
-				<Item Name="example 13 - grand child.vi" Type="VI" URL="../examples/example 13 - grand child.vi"/>
-				<Item Name="example 13 - list.vi" Type="VI" URL="../examples/example 13 - list.vi"/>
-			</Item>
+		<Item Name="examples" Type="Folder">
 			<Item Name="example 1 - plot.vi" Type="VI" URL="../examples/example 1 - plot.vi"/>
 			<Item Name="example 2 - value.vi" Type="VI" URL="../examples/example 2 - value.vi"/>
+			<Item Name="example 3 - subpanel.vi" Type="VI" URL="../examples/example 3 - subpanel.vi"/>
+			<Item Name="example 3 - subpanel1.vi" Type="VI" URL="../examples/example 3 - subpanel1.vi"/>
+			<Item Name="example 3 - subpanel2.vi" Type="VI" URL="../examples/example 3 - subpanel2.vi"/>
 			<Item Name="example 4 - string.vi" Type="VI" URL="../examples/example 4 - string.vi"/>
+			<Item Name="example 4b - child.vi" Type="VI" URL="../examples/example 4b - child.vi"/>
+			<Item Name="example 4b - grand child.vi" Type="VI" URL="../examples/example 4b - grand child.vi"/>
+			<Item Name="example 4b - string.vi" Type="VI" URL="../examples/example 4b - string.vi"/>
+			<Item Name="example 5 - child.vi" Type="VI" URL="../examples/example 5 - child.vi"/>
+			<Item Name="example 5 - grand child.vi" Type="VI" URL="../examples/example 5 - grand child.vi"/>
+			<Item Name="example 5 - parent.vi" Type="VI" URL="../examples/example 5 - parent.vi"/>
+			<Item Name="example 6 - child.vi" Type="VI" URL="../examples/example 6 - child.vi"/>
+			<Item Name="example 6 - grand child.vi" Type="VI" URL="../examples/example 6 - grand child.vi"/>
+			<Item Name="example 6 - visibility.vi" Type="VI" URL="../examples/example 6 - visibility.vi"/>
+			<Item Name="example 7 - child.vi" Type="VI" URL="../examples/example 7 - child.vi"/>
+			<Item Name="example 7 - cluster.vi" Type="VI" URL="../examples/example 7 - cluster.vi"/>
+			<Item Name="example 7 - grand child.vi" Type="VI" URL="../examples/example 7 - grand child.vi"/>
+			<Item Name="example 8 - child.vi" Type="VI" URL="../examples/example 8 - child.vi"/>
+			<Item Name="example 8 - grand child.vi" Type="VI" URL="../examples/example 8 - grand child.vi"/>
+			<Item Name="example 8 - mouse click.vi" Type="VI" URL="../examples/example 8 - mouse click.vi"/>
+			<Item Name="example 9 - bool.vi" Type="VI" URL="../examples/example 9 - bool.vi"/>
+			<Item Name="example 9 - child.vi" Type="VI" URL="../examples/example 9 - child.vi"/>
+			<Item Name="example 9 - grand child.vi" Type="VI" URL="../examples/example 9 - grand child.vi"/>
 			<Item Name="example 10 - resolve data.vi" Type="VI" URL="../examples/example 10 - resolve data.vi"/>
 			<Item Name="example 11 - tabs.vi" Type="VI" URL="../examples/example 11 - tabs.vi"/>
 			<Item Name="example 12 - enums.vi" Type="VI" URL="../examples/example 12 - enums.vi"/>
-		</Item>
-		<Item Name="Tests" Type="Folder">
-			<Item Name="test - all.vi" Type="VI" URL="../ui-testing/test - all.vi"/>
+			<Item Name="example 13 - child.vi" Type="VI" URL="../examples/example 13 - child.vi"/>
+			<Item Name="example 13 - grand child.vi" Type="VI" URL="../examples/example 13 - grand child.vi"/>
+			<Item Name="example 13 - list.vi" Type="VI" URL="../examples/example 13 - list.vi"/>
+			<Item Name="example 14 - sp.vi" Type="VI" URL="../examples/example 14 - sp.vi"/>
+			<Item Name="example 14 - splitters.vi" Type="VI" URL="../examples/example 14 - splitters.vi"/>
+			<Item Name="example 14 - ssp.vi" Type="VI" URL="../examples/example 14 - ssp.vi"/>
+			<Item Name="example 14 - sub ssp.vi" Type="VI" URL="../examples/example 14 - sub ssp.vi"/>
+			<Item Name="example 14 - sub.vi" Type="VI" URL="../examples/example 14 - sub.vi"/>
+			<Item Name="test - all.vi" Type="VI" URL="../examples/test - all.vi"/>
 		</Item>
 		<Item Name="utils" Type="Folder">
 			<Item Name="MGI backup" Type="Folder">
@@ -145,7 +125,6 @@
 				<Property Name="App_INI_aliasGUID" Type="Str">{FBE69F21-2A88-4137-BFF1-4494A5482989}</Property>
 				<Property Name="App_INI_GUID" Type="Str">{AC4E741B-5E78-4E48-B5F3-110760B4C88C}</Property>
 				<Property Name="App_serverConfig.httpPort" Type="Int">8002</Property>
-				<Property Name="App_serverType" Type="Int">0</Property>
 				<Property Name="Bld_autoIncrement" Type="Bool">true</Property>
 				<Property Name="Bld_buildCacheID" Type="Str">{DC60D93B-5E7D-436D-A338-89E52375BAEB}</Property>
 				<Property Name="Bld_buildSpecName" Type="Str">test</Property>
@@ -175,7 +154,7 @@
 				<Property Name="TgtF_companyName" Type="Str">FLUXiM AG</Property>
 				<Property Name="TgtF_fileDescription" Type="Str">test</Property>
 				<Property Name="TgtF_internalName" Type="Str">test</Property>
-				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2024 FLUXiM AG</Property>
+				<Property Name="TgtF_legalCopyright" Type="Str">Copyright ? 2024 FLUXiM AG</Property>
 				<Property Name="TgtF_productName" Type="Str">test</Property>
 				<Property Name="TgtF_targetfileGUID" Type="Str">{93DC929D-039A-497F-B87C-80A8F5A1DBD8}</Property>
 				<Property Name="TgtF_targetfileName" Type="Str">test.exe</Property>
